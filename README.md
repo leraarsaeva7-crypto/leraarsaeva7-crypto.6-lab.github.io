@@ -25,4 +25,4 @@
 ФИО: Арсаева Валерия Петровна
 Группа: ИСТ-37
 ## Ссылка на сайт
-file:///C:/Users/Asus/OneDrive/Desktop/лаб%206%20Арсаева/index.html#about
+https://leraarsaeva7-crypto.github.io/leraarsaeva7-crypto.6-lab.github.io/
