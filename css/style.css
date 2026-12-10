@@ -1,0 +1,442 @@
+/* =================================
+   ОБЩИЕ НАСТРОЙКИ
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #faf7f0;
+    color: #29251f;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* =================================
+   ШАПКА САЙТА
+================================= */
+
+.header {
+    min-height: 85px;
+    padding: 15px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #fffdf8;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: bold;
+    color: #8b3e2f;
+}
+
+.navigation {
+    display: flex;
+    gap: 30px;
+}
+
+.navigation a {
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.navigation a:hover,
+.navigation a:focus {
+    color: #b65b3e;
+}
+
+.header-button,
+.main-button {
+    display: inline-block;
+    padding: 12px 25px;
+    background: linear-gradient(135deg, #a94e35, #783323);
+    color: white;
+    border-radius: 30px;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.header-button:hover,
+.main-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 18px rgba(120, 51, 35, 0.3);
+}
+
+.header-button:focus,
+.main-button:focus,
+.order-button:focus {
+    outline: 3px solid #d99a58;
+    outline-offset: 4px;
+}
+
+/* =================================
+   ГЛАВНЫЙ ЭКРАН
+================================= */
+
+.hero {
+    min-height: 570px;
+    padding: 100px 8%;
+    display: flex;
+    align-items: center;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(20, 15, 10, 0.65),
+            rgba(20, 15, 10, 0.15)
+        ),
+        url("../images/hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 650px;
+    color: white;
+}
+
+.hero-subtitle,
+.section-subtitle {
+    color: #dca46c;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: 58px;
+    line-height: 1.15;
+    margin-bottom: 25px;
+    text-shadow: 2px 3px 8px rgba(0, 0, 0, 0.5);
+}
+
+.hero-description {
+    max-width: 520px;
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+
+/* =================================
+   РАЗДЕЛ МЕНЮ
+================================= */
+
+.menu-section {
+    padding: 85px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2,
+.about-section h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    color: #492d23;
+    margin-bottom: 12px;
+}
+
+.section-heading > p:last-child {
+    color: #777067;
+}
+
+/* =================================
+   КАТЕГОРИИ БЛЮД
+================================= */
+
+.categories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 45px;
+}
+
+.categories a {
+    padding: 10px 25px;
+    border: 1px solid #b65b3e;
+    border-radius: 25px;
+    color: #8b3e2f;
+
+    transition: all 0.3s ease;
+}
+
+.categories a:hover,
+.categories a:focus {
+    background-color: #8b3e2f;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* =================================
+   СЕТКА КАРТОЧЕК
+================================= */
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* =================================
+   КАРТОЧКА БЛЮДА
+================================= */
+
+.food-card {
+    position: relative;
+    overflow: hidden;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(50, 35, 20, 0.09);
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.food-card:hover,
+.food-card:focus-within {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(80, 45, 25, 0.18);
+}
+
+/* =================================
+   ИЗОБРАЖЕНИЯ БЛЮД
+================================= */
+
+.food-image {
+    height: 210px;
+    overflow: hidden;
+    position: relative;
+}
+
+.food-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        transparent,
+        rgba(0, 0, 0, 0.12)
+    );
+
+    pointer-events: none;
+}
+
+.food-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.food-card:hover .food-image img {
+    transform: scale(1.1);
+}
+
+/* =================================
+   ИНФОРМАЦИЯ О БЛЮДЕ
+================================= */
+
+.food-info {
+    padding: 22px;
+}
+
+.food-category {
+    color: #b65b3e;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.food-info h3 {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    margin: 8px 0;
+    color: #492d23;
+}
+
+.food-info p {
+    min-height: 65px;
+    font-size: 14px;
+    color: #777067;
+}
+
+/* =================================
+   ЦЕНА И КНОПКА ЗАКАЗА
+================================= */
+
+.food-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.price {
+    position: relative;
+    font-size: 21px;
+    font-weight: bold;
+    color: #8b3e2f;
+
+    transition: color 0.3s ease;
+}
+
+.price::after {
+    content: "";
+    display: block;
+    width: 0;
+    height: 2px;
+    background-color: #d99a58;
+
+    transition: width 0.3s ease;
+}
+
+.food-card:hover .price {
+    color: #c16b37;
+}
+
+.food-card:hover .price::after {
+    width: 100%;
+}
+
+.order-button {
+    padding: 9px 15px;
+    background-color: #8b3e2f;
+    color: white;
+    border-radius: 20px;
+    font-size: 13px;
+
+    transition:
+        background-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.order-button:hover {
+    background-color: #b65b3e;
+    transform: scale(1.05);
+}
+
+/* =================================
+   БЛОК О РЕСТОРАНЕ
+================================= */
+
+.about-section {
+    padding: 75px 15%;
+    text-align: center;
+    background-color: #eee7d9;
+}
+
+.about-section > p:last-child {
+    max-width: 700px;
+    margin: 15px auto 0;
+    color: #6f665c;
+}
+
+/* =================================
+   ПОДВАЛ САЙТА
+================================= */
+
+.footer {
+    padding: 45px 20px;
+    text-align: center;
+    background-color: #30251f;
+    color: #f8eee0;
+}
+
+.footer h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    color: #dca46c;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    margin: 7px 0;
+    font-size: 14px;
+}
+
+/* =================================
+   АДАПТАЦИЯ ДЛЯ ПЛАНШЕТОВ
+================================= */
+
+@media (max-width: 1000px) {
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .navigation {
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+}
+
+/* =================================
+   АДАПТАЦИЯ ДЛЯ ТЕЛЕФОНОВ
+================================= */
+
+@media (max-width: 650px) {
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navigation {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .header-button {
+        display: none;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 65px 7%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .menu-section {
+        padding: 55px 6%;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2,
+    .about-section h2 {
+        font-size: 30px;
+    }
+
+    .about-section {
+        padding: 55px 8%;
+    }
+}

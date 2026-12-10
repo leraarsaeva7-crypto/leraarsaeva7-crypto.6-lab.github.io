@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Tavola — Ресторан</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <a href="#home" class="logo">La Tavola</a>
+        <nav class="navigation">
+            <a href="#home">Главная</a>
+            <a href="#menu">Меню</a>
+            <a href="#about">О ресторане</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+        <a href="#menu" class="header-button">Наше меню</a>
+    </header>
+    <main>
+        <!-- Главный экран -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="hero-subtitle">
+                    РЕСТОРАН ИТАЛЬЯНСКОЙ КУХНИ
+                </p>
+                <h1>Вкус настоящей Италии</h1>
+                <p class="hero-description">
+                    Откройте для себя мир изысканных блюд,
+                    приготовленных с любовью и свежими продуктами.
+                </p>
+                <a href="#menu" class="main-button">
+                    Посмотреть меню
+                </a>
+            </div>
+        </section>
+        <!-- Меню ресторана -->
+        <section class="menu-section" id="menu">
+            <div class="section-heading">
+                <p class="section-subtitle">НАШЕ ПРЕДЛОЖЕНИЕ</p>
+                <h2>Популярные блюда</h2>
+                <p>Попробуйте лучшие блюда нашей кухни</p>
+            </div>
+            <!-- Категории блюд -->
+            <div class="categories">
+                <a href="#pizza">Пицца</a>
+                <a href="#pasta">Паста</a>
+                <a href="#salads">Салаты</a>
+                <a href="#desserts">Десерты</a>
+            </div>
+            <!-- Карточки блюд -->
+            <div class="menu-grid">
+                <!-- Пицца -->
+                <article class="food-card" id="pizza">
+                    <div class="food-image">
+                        <img src="images/pizza.jpeg"
+                             alt="Итальянская пицца Маргарита">
+                    </div>
+                    <div class="food-info">
+                        <span class="food-category">ПИЦЦА</span>
+                        <h3>Маргарита</h3>
+                        <p>
+                            Томаты, моцарелла, базилик
+                            и оливковое масло.
+                        </p>
+                        <div class="food-bottom">
+                            <span class="price">650 ₽</span>
+                            <a href="#contacts" class="order-button">
+                                Заказать
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <!-- Паста -->
+                <article class="food-card" id="pasta">
+                    <div class="food-image">
+                        <img src="images/pasta.jpeg"
+                             alt="Итальянская паста Карбонара">
+                    </div>
+                    <div class="food-info">
+                        <span class="food-category">ПАСТА</span>
+                        <h3>Паста Карбонара</h3>
+                        <p>
+                            Паста, бекон, сыр пармезан
+                            и сливочный соус.
+                        </p>
+                        <div class="food-bottom">
+                            <span class="price">520 ₽</span>
+                            <a href="#contacts" class="order-button">
+                                Заказать
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <!-- Салат -->
+                <article class="food-card" id="salads">
+                    <div class="food-image">
+                        <img src="images/salat.jpeg"
+                             alt="Свежий овощной салат">
+                    </div>
+                    <div class="food-info">
+                        <span class="food-category">САЛАТЫ</span>
+                        <h3>Овощной салат</h3>
+                        <p>
+                            Свежие овощи, зелень
+                            и фирменная заправка.
+                        </p>
+                        <div class="food-bottom">
+                            <span class="price">390 ₽</span>
+                            <a href="#contacts" class="order-button">
+                                Заказать
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <!-- Десерт -->
+                <article class="food-card" id="desserts">
+                    <div class="food-image">
+                        <img src="images/desert.jpeg"
+                             alt="Итальянский десерт тирамису">
+                    </div>
+                    <div class="food-info">
+                        <span class="food-category">ДЕСЕРТЫ</span>
+                        <h3>Тирамису</h3>
+                        <p>
+                            Нежный итальянский десерт
+                            с кофе и какао.
+                        </p>
+                        <div class="food-bottom">
+                            <span class="price">350 ₽</span>
+                            <a href="#contacts" class="order-button">
+                                Заказать
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <!-- О ресторане -->
+        <section class="about-section" id="about">
+            <p class="section-subtitle">LA TAVOLA</p>
+            <h2>Искусство итальянской кухни</h2>
+            <p>
+                Мы создаём атмосферу Италии, объединяя традиционные
+                рецепты, качественные продукты и любовь к кулинарии.
+            </p>
+        </section>
+    </main>
+    <!-- Подвал сайта -->
+    <footer class="footer" id="contacts">
+        <h2>La Tavola</h2>
+        <p>Итальянская кухня с любовью</p>
+        <p>Телефон: +7 (999) 123-45-67</p>
+        <p>© 2026 La Tavola. Все права защищены.</p>
+    </footer>
+</body>
+</html>
