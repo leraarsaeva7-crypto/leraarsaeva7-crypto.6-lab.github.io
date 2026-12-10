@@ -25,4 +25,4 @@
 ФИО: Арсаева Валерия Петровна
 Группа: ИСТ-37
 ## Ссылка на сайт
-(file:///C:/Users/Asus/OneDrive/Desktop/лаб%206%20Арсаева/index.html#about)
+file:///C:/Users/Asus/OneDrive/Desktop/лаб%206%20Арсаева/index.html#about
